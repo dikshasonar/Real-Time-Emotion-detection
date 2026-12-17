@@ -49,7 +49,6 @@ View the predicted emotion and confidence score.
 Real-Time-Emotion-detection/
 │
 ├── Emotion_Detection.ipynb
-
 └── README.md
 
 # 👩‍💻 Author
