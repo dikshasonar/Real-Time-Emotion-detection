@@ -9,7 +9,9 @@ The project is implemented using Python and TensorFlow in Google Colab, with web
 # Technologies Used
 
 Programming Language: Python
+
 Platform: Google Colab
+
 Deep Learning: TensorFlow, Keras
 Dataset: FER-2013
 Image Processing: OpenCV
